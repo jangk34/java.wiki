@@ -37,4 +37,4 @@ parseInt() 함수는 문자열을 숫자로 변환하여 리턴
 ```
 var l = parseInt("32");
 var m = parseInt("32",16);
-``
+```
