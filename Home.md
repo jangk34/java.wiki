@@ -31,10 +31,17 @@ else {
 
 
 ```
+function 함수 이름 (arg1, arg2, ..., argn) {
+ ...프로그램 코드...
+ 결과를 반환(리턴)하는 return 문
+}
 
 parseInt() 함수는 문자열을 숫자로 변환하여 리턴
 
 ```
 var l = parseInt("32");
 var m = parseInt("32",16);
+
 ```
+
+
