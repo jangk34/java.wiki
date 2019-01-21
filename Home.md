@@ -4,7 +4,7 @@
 * 리스트 1
 * 리스트 2
 
-> 자바스크립트 코드 정리
+> 자바스크립트 1일차 코드 정리
 
 ```
 <a href="javascript:alet('클릭하셨어요?'>")/>
@@ -28,5 +28,13 @@ else if (ret == "") {
 else {
 	
 }
+
+
 ```
 
+parseInt() 함수는 문자열을 숫자로 변환하여 리턴
+
+```
+var l = parseInt("32");
+var m = parseInt("32",16);
+``
