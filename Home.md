@@ -4,15 +4,29 @@
 * 리스트 1
 * 리스트 2
 
-> 여기는 인용문입니다.
+> 자바스크립트 코드 정리
 
 ```
-public static void main(String[] args) {
+<a href="javascript:alet('클릭하셨어요?'>")/>
 
-	/*	for (int i=1; i<10; i++) {
-			for(int j=2; j<10; j++) {
-		System.out.print(j + "*" + i + "=" + i*j + "/t");
-	}
+<script>
+
+/* var ret = confirm("전송할까요?")
+if(ret == true) {
+}
+else {
+}
+ */
+
+var ret = prompt("이름을 입력하세요", "황기태");
+if (ret == null) {
+	
+}
+else if (ret == "") {
+	
+}
+else {
+	
 }
 ```
 
